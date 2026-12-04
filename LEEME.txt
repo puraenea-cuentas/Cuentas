@@ -1,0 +1,5 @@
+Cuentas de casa - app instalable
+
+Sube estos archivos tal cual (sin carpetas) a un sitio web con https, por ejemplo GitHub Pages.
+Abre la dirección en Chrome del móvil y pulsa 'Instalar app' o 'Añadir a pantalla de inicio'.
+Tus datos se guardan solo en el móvil; no se suben a ninguna parte.
